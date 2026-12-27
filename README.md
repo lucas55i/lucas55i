@@ -40,6 +40,5 @@ Atuo como SRE em ambiente bancário, cuidando da infraestrutura e da confiabilid
 ### Estatísticas
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=lucas55i&show_icons=true&theme=bear" alt="Estatísticas do GitHub de lucas55i" width="400">
   <img src="https://streak-stats.demolab.com?user=lucas55i&theme=dark&hide_border=true" alt="Sequência de contribuições de lucas55i" width="400">
 </p>
